@@ -101,6 +101,7 @@ npm run dev
 ## Deployment
 
 Live Demo: https://finance-dash-board-ui.netlify.app/
+
 Repository: https://github.com/zahidkhancodes/Finance_Dashboard_UI.git
 
 ---
