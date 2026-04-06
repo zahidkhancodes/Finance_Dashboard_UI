@@ -1,16 +1,124 @@
-# React + Vite
+# Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple finance dashboard built to demonstrate how I approach UI design, component structuring, and state management on the frontend.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
 
-## React Compiler
+This project simulates a basic finance dashboard where users can:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* View overall balance, income, and expenses
+* Explore transactions with filtering and sorting
+* Understand spending patterns using charts
+* Switch between roles (Viewer / Admin) to see different UI behavior
+* View simple insights based on transaction data
 
-## Expanding the ESLint configuration
+The main focus was to keep the UI clean and easy to use, without adding unnecessary complexity.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+* React (Vite)
+* Tailwind CSS
+* Recharts (for charts)
+* Context API (state management)
+* LocalStorage (data persistence)
+
+---
+
+## Project Structure
+
+The project is organized into:
+
+* `components/` → reusable UI components (cards, charts, tables)
+* `pages/` → main screens (Dashboard, Transactions, Insights)
+* `context/` → global state (transactions, filters, role, dark mode)
+* `data/` → mock transaction data
+* `utils/` → helper functions (formatting, grouping)
+
+---
+
+## Features
+
+### Dashboard
+
+* Summary cards (Balance, Income, Expenses, Savings Rate)
+* Balance trend chart (time-based)
+* Spending breakdown by category
+
+### Transactions
+
+* Transaction list with date, amount, category, and type
+* Search, filter, and sorting
+* Admin can add new transactions
+
+### Role-Based UI
+
+* Viewer → read-only access
+* Admin → can add transactions
+* Role switching via UI toggle
+
+### Insights
+
+* Highest spending category
+* Best saving month
+* Month-over-month comparison
+* Monthly income vs expenses chart
+
+### State Management
+
+Handled using Context API:
+
+* Transactions
+* Filters
+* Role
+* Dark mode
+
+---
+
+## Design Decisions
+
+* Kept UI minimal and readable using Tailwind
+* Used simple layouts and spacing for clarity
+* Charts are kept focused and not overloaded
+* Used mock data and localStorage instead of backend
+
+---
+
+## Setup Instructions
+
+```bash
+git clone https://github.com/zahidkhancodes/Finance_Dashboard_UI.git
+cd Finance_Dashboard_UI
+npm install
+npm run dev
+```
+
+---
+
+## Deployment
+
+Live Demo: https://finance-dash-board-ui.netlify.app/
+Repository: https://github.com/zahidkhancodes/Finance_Dashboard_UI.git
+
+---
+
+## Notes
+
+* Uses mock data for simplicity
+* Focus was on UI and frontend logic
+* Not intended to be production-ready
+
+---
+
+## Future Improvements
+
+* Edit/Delete transactions
+* Backend integration
+* Authentication
+* More advanced analytics
+* Export data (CSV/JSON)
+
+---
